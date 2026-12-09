@@ -1,61 +1,64 @@
-# TI.2 – Microsoft Word: zadania W1, W2 i W3 (przewodnik krok po kroku)
+# TI.2 – Microsoft Word: zadania W1–W6 (przewodnik krok po kroku)
 
-Ten folder zawiera instrukcję laboratoryjną oraz ukończony plik Worda z części II przedmiotu **Technologie Informacyjne** (Politechnika Wrocławska, Wydział Zarządzania).
+Ten folder zawiera instrukcje laboratoryjne oraz ukończony plik Worda z części II przedmiotu **Technologie Informacyjne** (Politechnika Wrocławska, Wydział Zarządzania).
 
 ## 1. Zawartość folderu `word`
 
 | Plik | Opis |
 | :--- | :--- |
 | [`TI.2_Word.W1+W2+W3_InstrukcjaLab.pdf`](./TI.2_Word.W1+W2+W3_InstrukcjaLab.pdf) | Oryginalna treść zadań laboratoryjnych W1, W2 i W3 (str. 9–10). |
-| [`TI.2_Word.Wx_PlikRoboczy.docx`](./TI.2_Word.Wx_PlikRoboczy.docx) | Gotowy dokument do oddania. Zawiera oryginalny plik oraz wyłącznie zmiany z poleceń W1, W2 i W3. |
-| [`README.md`](./README.md) | Ten przewodnik. Tłumaczy każdy krok, uzasadnienie decyzji i odpowiedzi na pytania z PDF-a. |
+| [`TI.2_Word.W4+W5+W6_InstrukcjaLab.pdf`](./TI.2_Word.W4+W5+W6_InstrukcjaLab.pdf) | Oryginalna treść zadań laboratoryjnych W4, W5 i W6 (str. 11–12). |
+| [`TI.2_Word.Wx_PlikRoboczy.docx`](./TI.2_Word.Wx_PlikRoboczy.docx) | Gotowy dokument do oddania. Zawiera komplet wykonanych zadań W1–W6. |
+| [`README.md`](./README.md) | Ten przewodnik. Opisuje każdy krok, użyte ustawienia oraz odpowiedzi na pytania z instrukcji. |
 
 ---
 
-## 2. Co zmieniłem w pliku, a co zachowałem z oryginału
+## 2. Zakres zmian w pliku roboczym
 
-Zachowałem oryginalne marginesy strony, puste akapity, odstępy w bloku tytułowym oraz wbudowane style `Normalny`, `Nagłówek 2`, `Nagłówek 3` i `Spis treści 1–3`. Do pliku trafiły wyłącznie zmiany wynikające wprost z poleceń PDF.
+Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korekty, przypis dolny, komentarz i zarejestrowane śledzenie zmian). Następnie w tym samym pliku wykonałem w 100% polecenia z instrukcji W4, W5 i W6.
 
 * **Wykonałem w pliku `TI.2_Word.Wx_PlikRoboczy.docx` (do oddania):**
-  * **W1.2 (a–e):** 3 akapity na górze pierwszej strony artykułu (formatowanie znaków i 2 sformatowane akapity), lista punktowana oraz wielopoziomowa lista numerowana.
-  * **W1.3 (a–e):** zamiana średników na tabulatory w 5 niebieskich akapitach oraz jednolite pozycje tabulacyjne z wyrównaniem „Kwoty” do prawej i kropką wiodącą.
-  * **W2.1 (a, d):** przypisanie stylów `Nagłówek 1`, `Nagłówek 2` i `Nagłówek 3` do 15 tytułów rozdziałów i podrozdziałów.
-  * **W2.2 (b, c):** wyraźna modyfikacja stylu `Nagłówek 1` oraz utworzenie i użycie stylu `StylFantazyjny`.
-  * **W2.3 (a–c):** nowa strona na początku dokumentu, automatyczny spis treści, edycja tytułu rozdziału 3 i aktualizacja spisu.
-  * **W3.1 (a–c):** ustawienie języka angielskiego dla angielskich terminów, poprawa błędów pisowni i gramatyki oraz Znajdź i Zamień.
-  * **W3.2 (a–c):** przypis dolny z datą tłumaczenia, komentarz we Wstępie oraz zarejestrowane zmiany ze śledzenia zmian (funkcja na koniec wyłączona).
-* **Pominąłem w pliku (ćwiczenia interfejsowe, które nie zostawiają trwałego śladu):**
-  * **W1.1 (a, b):** przełączanie opcji na wstążce Widok i otwieranie próbnych szablonów w `Plik → Nowy`.
-  * **W1.2 (f):** włączenie i wyłączenie przycisku `Pokaż Wszystko (¶)`.
-  * **W2.1 (b, c) i W2.2 (a):** podgląd Okienka nawigacji, Galerii szybkich stylów i dymków definicji w oknie Style.
-  * **W3.1 (d, e):** podgląd Tezaurusa oraz okna Statystyka wyrazów (wyniki podaję poniżej).
+  * **W1.2–W1.3:** 3 sformatowane akapity, 2 listy (punktowana i wielopoziomowa) oraz niebieskie dane na końcu rozdziału 4 (później skonwertowane w W4.1a na tabelę).
+  * **W2.1–W2.3:** style `Nagłówek 1–3`, zmodyfikowany `Nagłówek 1`, nowy styl `StylFantazyjny`, strona ze spisem treści i jego aktualizacja.
+  * **W3.1–W3.2:** język angielski dla angielskich pojęć, poprawa pisowni i gramatyki, Znajdź/Zamień, przypis dolny, komentarz we Wstępie i zarejestrowane śledzenie zmian (na koniec wyłączone).
+  * **W4.1–W4.3:** konwersja niebieskich danych na tabelę wydatków, kolumna `L.p.` z autonumerowaniem, pusty wiersz na sumę, scalenie `Nazwisko Imię`, sortowanie alfabetyczne, ręczne krawędzie i cieniowanie, 3 puste tabele ze stylami, tabela zwężona i wyśrodkowana, podpisy `Tabela` oraz automatyczny spis tabel.
+  * **W5.1–W5.3:** 3 źródła w stylu `Harvard — Anglia`, 3 cytowania w tekście, automatyczna bibliografia, symbole (`Symbol`, `Wingdings`), własne równanie matematyczne, obrazek, clipart SVG, wykres kolumnowy, wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami, schemat organizacyjny SmartArt, podpisy `Rys.` i automatyczny spis rysunków.
+  * **W6.1–W6.2d:** pusta pierwsza strona, różne nagłówki stron parzystych i nieparzystych (`{PAGE} z {NUMPAGES}`, `Filip Stankiewicz`, pole `{DATE}`), stopka `ROBOCZY` oraz marginesy lustrzane `4 cm` i `2 cm`.
+* **Ćwiczenia interfejsowe (nie zostawiają śladu w `.docx`, opisałem je poniżej):**
+  * **W1.1 (a–b), W1.2f, W2.1 (b–c), W2.2a, W3.1 (d–e):** przegląd widoku, szablonów, znaków niedrukowalnych, tezaurusa i statystyki wyrazów.
+  * **W4.2h, W6.1e, W6.2 (a–c, e):** przegląd wstążek narzędzi tabel i nagłówków oraz plansz widoku Backstage (`Plik → Drukuj`, właściwości, wersje, e-mail, eksport PDF).
 
 ---
 
 ## 3. Mapa stron i statystyki dokumentu
 
-| Strona | Co znajdziesz na stronie |
-| :---: | :--- |
-| **1** | Automatyczny **Spis treści** (poziomy 1–3, zaktualizowany po zmianie tytułu rozdziału 3). |
-| **2** | Akapity i dwie listy z **W1.2**, tytuł artykułu, pierwszy akapit ze stylem **StylFantazyjny** oraz **przypis dolny `i`** z datą tłumaczenia. |
-| **3** | Drugi akapit ze stylem **StylFantazyjny** oraz rozdziały **1. Wstęp** (z **komentarzem `[FS1]`**) i **2. Typy systemów informatycznych** (`Nagłówek 1`). |
-| **4** | Podrozdziały **2.1–2.3** (`Nagłówek 2`). |
-| **5** | Podrozdziały **2.4–2.6.2** (`Nagłówek 2` i `Nagłówek 3`). |
-| **6** | Podrozdziały **2.6.3–2.7** (`Nagłówek 2` i `Nagłówek 3`). |
-| **7** | Zaktualizowany rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** z widocznym **Śledzeniem zmian**. |
-| **8** | Rozdział **4. Wysokie koszty menadżerów IT**, trzeci akapit ze stylem **StylFantazyjny** oraz 5 niebieskich akapitów ułożonych **tabulatorami**. |
+| Strona | Układ nagłówka / marginesów | Co znajdziesz na stronie |
+| :---: | :--- | :--- |
+| **1** | Pierwsza strona — **pusty nagłówek i stopka** | Automatyczny **Spis treści** (poziomy 1–3, zaktualizowany). |
+| **2** | Parzysta (`2 z 12` po lewej, data po prawej) | Akapity i listy z **W1.2**, blok tytułowy, `StylFantazyjny` oraz **przypis dolny `i`**. |
+| **3** | Nieparzysta (data po lewej, `3 z 12` po prawej) | `StylFantazyjny`, **1. Wstęp** (z **komentarzem `[FS1]`**) i **2. Typy systemów informatycznych**. |
+| **4** | Parzysta (`4 z 12` po lewej) | Podrozdziały **2.1–2.3** (`Nagłówek 2`). |
+| **5** | Nieparzysta (`5 z 12` po prawej) | Podrozdziały **2.4–2.6.2** z cytowaniami **`(Laudon & Laudon, 2020)`** i **`(Porter & Millar, 1985)`**. |
+| **6** | Parzysta (`6 z 12` po lewej) | Podrozdziały **2.6.3–2.7** z cytowaniem **`(Kisielnicki, 2014)`**. |
+| **7** | Nieparzysta (`7 z 12` po prawej) | Rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** (ze **Śledzeniem zmian**). |
+| **8** | Parzysta (`8 z 12` po lewej) | Rozdział **4. Wysokie koszty menadżerów IT**, **Tabela 1** (wydatki) oraz **Tabela 2** i **Tabela 3**. |
+| **9** | Nieparzysta (`9 z 12` po prawej) | **Tabela 4** (zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (obrazek) i **Rys. 2** (clipart SVG). |
+| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (wykres), **Rys. 4** (wycinek ekranu) i **Rys. 5** (5 zgrupowanych kształtów ze strzałkami). |
+| **11** | Nieparzysta (`11 z 12` po prawej) | **Rys. 6** – pionowy **schemat organizacyjny firmy (SmartArt)**. |
+| **12** | Parzysta (`12 z 12` po lewej) | Automatyczny **Spis tabel**, automatyczny **Spis rysunków** oraz **Bibliografia** (styl Harvard). |
 
-### Statystyka wyrazów (W3.1e)
+### Statystyka wyrazów (porównanie etapów)
 
-| Parametr | Oryginał (przed pracą) | Gotowy plik (po W1–W3) |
-| :--- | :---: | :---: |
-| Strony | 5 | **8** |
-| Wyrazy | 1 168 | **1 386** |
-| Znaki (bez spacji) | 8 276 | **9 469** |
-| Znaki (ze spacjami) | 9 415 | **10 800** |
-| Akapity | 45 | **71** |
-| Wiersze | 188 | **224** |
-| Błędy gramatyczne w Wordzie | 9 | **0** |
+| Parametr | Oryginał | Po W1–W3 | Gotowy plik (po W1–W6) |
+| :--- | :---: | :---: | :---: |
+| Strony | 5 | 8 | **12** |
+| Wyrazy | 1 168 | 1 386 | **1 673** |
+| Znaki (bez spacji) | 8 276 | 9 469 | **11 150** |
+| Znaki (ze spacjami) | 9 415 | 10 800 | **12 754** |
+| Akapity | 45 | 71 | **118** |
+| Wiersze | 188 | 224 | **336** |
+| Tabele | 0 | 0 | **4** |
+| Źródła bibliografii (Harvard) | 0 | 0 | **3** |
 
 ---
 
@@ -63,110 +66,145 @@ Zachowałem oryginalne marginesy strony, puste akapity, odstępy w bloku tytuło
 
 ### Zadanie 1: Konfigurowanie obszaru roboczego (1a–1b)
 
-* **1a:** Wejdź na wstążkę **Widok**. Włącz **Linijkę** (ułatwia ustawianie tabulatorów) oraz **Okienko nawigacji** (pokazuje strukturę nagłówków).
-* **1b:** Kliknij **Plik → Nowy** i obejrzyj dostępne szablony. Nie oddajesz tych próbnych dokumentów.
+* **1a:** Włącz na wstążce **Widok** opcje **Linijka** oraz **Okienko nawigacji**.
+* **1b:** Kliknij **Plik → Nowy** i obejrzyj dostępne szablony dokumentów.
 
 ### Zadanie 2: Wprowadzanie i formatowanie tekstu (2a–2f)
 
-Na górze pierwotnej pierwszej strony (po wstawieniu spisu treści to **strona 2**) umieściłem 3 akapity oraz 2 listy bez zbędnych nagłówków i linii ozdobnych.
+Na górze strony 2 umieściłem 3 akapity oraz 2 listy wyliczeniowe.
 
-* **2a (Akapity na górze strony):** Dodałem akapity przed oryginalną treścią dokumentu.
-  * **Czym jest akapit?** Akapit to fragment tekstu zakończony znakiem podziału akapitu (`Enter`, symbol `¶`). Word zapisuje wyrównanie, wcięcia, odstępy i tabulatory osobno dla każdego akapitu.
-* **2b (Formatowanie znaków):** W pierwszym akapicie użyłem opcji z grupy **Czcionka** i okna **Narzędzia główne → Czcionka → Więcej…**:
-  * **pogrubienie**, *kursywa*, podkreślenie faliste, kolor bordowy (`#8B0000`),
-  * **Kapitaliki** z rozstrzeleniem znaków `1,5 pkt` (zakładka *Zaawansowane*),
-  * indeks górny (`10²`).
-* **2c (Formatowanie dwóch akapitów):** Ustawiłem cechy z grupy **Akapit** i okna **Narzędzia główne → Akapit → Więcej…**:
-  * **Akapit 1:** justowanie, wcięcie lewe `0,5 cm`, wcięcie pierwszego wiersza `0,8 cm`, interlinia `1,5`, odstępy przed/po `6 pkt`, lewe obramowanie (`3 pkt`, `#1B365D`) i jasnoniebieskie cieniowanie (`#EEF4FA`).
-  * **Akapit 2:** wyrównanie do prawej, wcięcie lewe i prawe po `1,5 cm`, odstęp po `8 pkt`, przerywane obramowanie czterech krawędzi (`#5C6BC0`) i jasnoszare cieniowanie (`#F5F5F5`).
-* **2d (Dwie listy wyliczeniowe):**
-  * **Lista 1 (punktory):** 3 krótkie wiersze z dostosowanym punktorem rombowym `◆` (`#1B365D`).
-  * **Lista 2 (numerowana wielopoziomowa):** 5 wierszy na dwóch poziomach (`1.`, `1.1.`, `1.2.`, `2.`, `2.1.`).
-* **2e (Lista płaska a wielopoziomowa):**
-  * **Lista płaska (jednopoziomowa)** prowadzi jedną numerację (`1., 2., 3.`) bez podpunktów.
-  * **Lista wielopoziomowa** buduje hierarchię (`1. → 1.1. → 1.2.`). Poziom zmieniasz klawiszem `Tab` lub `Shift+Tab`.
-* **2f (Pokaż Wszystko `¶`):** Przycisk **Narzędzia główne → Akapit → ¶** wyświetla spacje (`·`), tabulatory (`→`), końce akapitów (`¶`) i podziały stron. Na koniec go wyłączasz.
+* **2a (Akapity):** Akapit to blok tekstu zakończony znakiem podziału akapitu (`Enter`, symbol `¶`). Word przechowuje wyrównanie, wcięcia, odstępy i tabulatory osobno dla każdego akapitu.
+* **2b (Formatowanie znaków):** W pierwszym akapicie użyłem pogrubienia, kursywy, podkreślenia falistego, koloru bordowego (`#8B0000`), kapitalików z rozstrzeleniem `1,5 pkt` i indeksu górnego (`10²`).
+* **2c (Formatowanie akapitów):**
+  * **Akapit 1:** justowanie, wcięcie lewe `0,5 cm`, pierwszy wiersz `0,8 cm`, interlinia `1,5`, odstępy `6 pkt`, lewe obramowanie (`#1B365D`) i jasnoniebieskie cieniowanie.
+  * **Akapit 2:** wyrównanie do prawej, wcięcia po `1,5 cm`, odstęp po `8 pkt`, przerywane obramowanie (`#5C6BC0`) i jasnoszare cieniowanie.
+* **2d–2e (Listy):** Dodałem listę punktowaną (`◆`) i dwupoziomową listę numerowaną (`1.`, `1.1.`, `1.2.`, `2.`, `2.1.`). Poziom listy zmieniasz klawiszami `Tab` i `Shift+Tab`.
+* **2f (`Pokaż Wszystko ¶`):** Przycisk na wstążce **Narzędzia główne** odkrywa spacje, tabulatory i podziały akapitów.
 
 ### Zadanie 3: Tabulatory, pozycje, wyrównanie i znak wiodący (3a–3e)
 
-Na końcu rozdziału 4 (strona 8) znajduje się 5 niebieskich akapitów rozdzielonych średnikami (`Nazwisko;Imię;Wydatek;Kwota` oraz 4 wiersze wydatków).
-
-1. **Zamiana średników na tabulatory (3c):** W zaznaczonych 5 niebieskich akapitach zamieniłem wszystkie średniki `;` na znaki tabulacji `^t` (3 tabulatory i 0 średników w każdym wierszu). Zachowałem oryginalną czcionkę, kolor niebieski (`#0033CC`) oraz odstępy akapitów.
-2. **Jednolite pozycje tabulacyjne (3b, 3d):** Na stronie A4 z marginesami po `3,0 cm` szerokość tekstu wynosi dokładnie **`15,0 cm`**. Dla wszystkich 5 zaznaczonych akapitów naraz ustawiłem 3 identyczne tabulatory:
-
-| Nr | Kolumna | Pozycja | Wyrównanie | Znak wiodący | Dlaczego ta wartość? |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| — | `Nazwisko` | `0,0 cm` | Do lewej (margines) | Brak | Pierwsza kolumna zaczyna wiersz. |
-| 1 | `Imię` | **`2,3 cm`** | Do lewej | Brak | Najdłuższe nazwisko (`Weasley`, `Nazwisko`) mieści się z luzem. |
-| 2 | `Wydatek` | **`4,5 cm`** | Do lewej | Brak | Najdłuższe imię (`Hermiona`) nie nachodzi na opis wydatku. |
-| 3 | `Kwota` | **`15,0 cm`** | **Do prawej** | **Kropka (`2 ......`)** | Wszystkie kwoty równają się dokładnie do prawego marginesu. |
-
-3. **Weryfikacja uwagi z 3e:** Wszystkie 5 niebieskich akapitów ma identyczną definicję tabulatorów. Gdy zaznaczysz cały niebieski blok w Wordzie, wszystkie 3 czarne znaczniki na linijce świecą się stale i nie zanikają.
+Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach rozdziału 4 i ustawiłem pozycje `2,3 cm`, `4,5 cm` oraz `15,0 cm` (do prawej z kropką wiodącą). W zadaniu **W4.1a** skonwertowałem ten blok na tabelę wydatków.
 
 ---
 
 ## 5. Temat W2 – Style, motywy i spis treści
 
-### Zadanie 1: Stosowanie stylów nagłówkowych (1a–1d)
-
-Przypisałem wbudowane style nagłówkowe do wszystkich 15 tytułów i wyczyściłem z nich bezpośrednie nadpisania czcionki, aby style działały prawidłowo. Nie usuwałem oryginalnych pustych akapitów ani nie zmieniałem stylów `Nagłówek 2` i `Nagłówek 3`.
-
-| Poziom stylu | Przypisane tytuły w dokumencie |
-| :--- | :--- |
-| **Nagłówek 1** (4 szt.) | `1. Wstęp`, `2. Typy systemów informatycznych`, `3. Tendencje rozwojowe współczesnych systemów informatycznych`, `4. Wysokie koszty menadżerów IT` |
-| **Nagłówek 2** (7 szt.) | `2.1 Systemy TPS`, `2.2 Systemy OAS`, `2.3 Systemy KWS`, `2.4 Systemy MIS`, `2.5 Systemy DSS`, `2.6 Przykłady systemów DSS.`, `2.7 Systemy ESS` |
-| **Nagłówek 3** (4 szt.) | `2.6.1 Systemy GDSS`, `2.6.2 Systemy Harmonogramowania przedsięwzięć`, `2.6.3 Planowanie tendencji.`, `2.6.4 Narzędzia do przetwarzania danych w informację` |
-
-Po włączeniu **Widok → Okienko nawigacji** (1b) od razu widzisz pełną strukturę dokumentu po lewej stronie.
-
-### Zadanie 2: Modyfikacja Nagłówka 1 i nowy styl (2a–2c)
-
-* **2b (Modyfikacja `Nagłówek 1`):** Zmieniłem wbudowany `Nagłówek 1` tak, aby wyraźnie różnił się od oryginalnej definicji (`Tms Rmn` 15 pkt):
-  * czcionka **Calibri 18 pkt**, **pogrubiona**, **kapitaliki**, kolor granatowy **`#1B365D`**,
-  * odstęp przed `18 pkt`, po `8 pkt`, dolne obramowanie `1,5 pkt` (`#1B365D`) oraz jasnoniebieskie cieniowanie (`#EBF1F8`).
-  * **Odpowiedź na pytanie z 2b:** Zmiana stylu działa globalnie w całym dokumencie i od razu aktualizuje wszystkie 4 akapity ze stylem `Nagłówek 1`.
-* **2c (Nowy styl `StylFantazyjny`):** Utworzyłem nowy styl akapitowy:
-  * czcionka **Georgia 11,5 pkt**, **kursywa**, kolor ciemnofioletowy **`#4A148C`**,
-  * justowanie, wcięcia lewe i prawe po `0,8 cm`, interlinia `1,15`, odstępy przed/po `8 pkt`,
-  * podwójne fioletowe obramowanie (`#7B1FA2`) i lawendowe cieniowanie (`#F3E5F5`).
-  * Zastosowałem `StylFantazyjny` do **3 akapitów**: opisu autorki (str. 2), opisu tłumacza (str. 3) oraz wstępu do rozdziału 4 (str. 8).
-
-### Zadanie 3: Wstawianie i aktualizacja spisu treści (3a–3c)
-
-1. **3a:** Na samym początku dokumentu wstawiłem podział strony (`Ctrl+Enter`).
-2. **3b:** Na nowej stronie 1 wstawiłem automatyczny spis treści (**Odwołania → Spis treści**, poziomy 1–3) bez modyfikowania oryginalnych stylów `Spis treści 1–3`.
-3. **3c:** Zmieniłem tytuł rozdziału 3 z `3. Tendencje rozwojowe systemów informatycznych` na **`3. Tendencje rozwojowe współczesnych systemów informatycznych`** (wstawiłem wyraz „współczesnych”).
-   * **Czy zmiana od razu pojawia się w spisie?** Nie. Spis treści wymaga ręcznej aktualizacji (**Aktualizuj spis → Aktualizuj cały spis**). Po aktualizacji spis na stronie 1 zawiera nowy tytuł i właściwe numery stron.
+* **2.1 (Style nagłówkowe):** Przypisałem wbudowane style `Nagłówek 1` (4 rozdziały), `Nagłówek 2` (7 podrozdziałów) i `Nagłówek 3` (4 punkty).
+* **2.2b (Modyfikacja `Nagłówek 1`):** Ustawiłem czcionkę **Calibri 18 pkt**, pogrubienie, kapitaliki, kolor `#1B365D`, odstępy `18 pkt` / `8 pkt`, dolne obramowanie i jasnoniebieskie cieniowanie. Zmiana stylu aktualizuje od razu wszystkie nagłówki w dokumencie.
+* **2.2c (`StylFantazyjny`):** Utworzyłem styl akapitowy (Georgia `11,5 pkt`, kursywa, kolor `#4A148C`, podwójne fioletowe obramowanie i lawendowe tło) i zastosowałem go do 3 akapitów.
+* **2.3 (Spis treści):** Wstawiłem stronę 1 z automatycznym spisem treści, zmieniłem tytuł rozdziału 3 na **`3. Tendencje rozwojowe współczesnych systemów informatycznych`** i zaktualizowałem cały spis.
 
 ---
 
 ## 6. Temat W3 – Odwołania, operacje recenzji i wyszukiwania
 
-### Zadanie 1: Język, korekta, Znajdź/Zamień, Tezaurus i statystyka (1a–1e)
+* **3.1 (Język, korekta, Znajdź/Zamień):** Ustawiłem język angielski dla angielskich terminów, poprawiłem wszystkie błędy pisowni i gramatyki oraz zamieniłem formy `tranzakcj` → `transakcj` i błędne odmiany słowa `menedżer`.
+* **3.2a (Przypis dolny):** Za nazwiskiem `Brzęczyszczykiewicz` na stronie 2 dodałem przypis `i`: *„Data tłumaczenia: 15 maja 1992 r.”*.
+* **3.2b (Komentarz):** W rozdziale `1. Wstęp` dodałem komentarz `[FS1]` do frazy `systemy doradcze - Expert Systems`.
+* **3.2c (Śledzenie zmian):** W rozdziale 3 zarejestrowałem zamianę `obecnie` → `współcześnie` oraz dopisane zdanie o chmurze obliczeniowej, a potem wyłączyłem rejestrowanie zmian.
 
-* **1a (Język sprawdzania pisowni):** Dla angielskich pojęć i nazw w tekście (m.in. `Transaction Processing Systems`, `Forecasting Packages`, `MODELING`, `DATABASE QUERY & REPORT WRITERS`, `Expert Systems`) ustawiłem język **Angielski (Stany Zjednoczone)**. Oryginalne ustawienia języka polskiego dla reszty tekstu pozostały bez zmian.
-* **1b (Pisownia i gramatyka):** Poprawiłem wszystkie rzeczywiste błędy pisowni i gramatyki wskazane przez korektor Worda (0 błędów gramatycznych).
-  * *Poprawione literówki:* `wykożystywania` → `wykorzystywania`, `opreracje` → `operacje`, `Najprostrzym` → `Najprostszym`, `wpółdziałanie` → `współdziałanie`, `przelczania` → `przeliczania`, `QatroPro` → `Quattro Pro`, `gramadzące` → `gromadzące`, `eletroniczna` → `elektroniczna`, `Zawiara` → `Zawiera`, `interface'u` → `interfejsu`, `Intormation` → `Information`, `standartowego` → `standardowego`, `najprostrzych` → `najprostszych`, `zrozymiałej` → `zrozumiałej`, `przezdstawiane` → `przedstawiane`, `przedsiębioratwa` → `przedsiębiorstwa`, `przedewszystki` → `przede wszystkim`, `Mikrosoft` → `Microsoft`, `dodtyczących` → `dotyczących`, `Odpowiedz` → `Odpowiedź`, `terminaże` → `terminarze`, `Subskrybcja` → `Subskrypcja`.
-  * *Poprawione błędy gramatyczne wskazane przez Worda:* `nr 4/1992 .` → `nr 4/1992.`, `MS-Word,Word Perfect` → `MS-Word, Word Perfect`, `Najczęściej jej skład wchodzą:` → `Najczęściej w jej skład wchodzą:`, brakujące przecinki przed „ale”.
-  * *Czego nie zmieniałem:* Celowych żartobliwych nazw z oryginału (`Monique Claviaturke`, `Grzegorz Brzęczyszczykiewicz`, `pecetologii`, `dyskoformatogenezy`, `Hogwart`, `Dumbledore’a`, `MagicznaKsięgowość`, `SeeThru-NudeYou`, `Witch-o-Bitch`) ani poprawnej interpunkcji nieoznaczonej jako błąd.
-* **1c (Znajdź i Zamień):** Narzędziem **Narzędzia główne → Zamień (`Ctrl+H`)** zamieniłem wszystkie wystąpienia `tranzakcj` → `transakcj` (5 wystąpień) oraz błędne formy `menagerów` / `managerowi` / `amerykański manager` na `menedżerów` / `menedżerowi` / `amerykański menedżer`.
-* **1d (Tezaurus):** Zaznacz w Wordzie wyraz (np. `przedsiębiorstwo`) i kliknij **Recenzja → Tezaurus** (`Shift+F7`), aby wyświetlić listę synonimów (*firma, spółka, zakład, korporacja, biznes*).
-* **1e (Statystyka wyrazów):**
-  * **Co pokazuje lewa część paska stanu u dołu okna?** Pokazuje bieżący numer strony i liczbę stron (np. `Strona 1 z 8`), liczbę wyrazów (`1 386 wyrazów`), ikonę korekty oraz język zaznaczonego tekstu. Kliknięcie liczby wyrazów otwiera okno **Statystyka wyrazów**.
+---
 
-### Zadanie 2: Przypis dolny, komentarz i śledzenie zmian (2a–2c)
+## 7. Temat W4 – Tabele
 
-* **2a (Przypis dolny):** Tuż za nazwiskiem `Brzęczyszczykiewicz` w wierszu `Tłum. Grzegorz Brzęczyszczykiewicz` na stronie 2 wstawiłem przypis dolny (**Odwołania → Wstaw przypis dolny**) o treści:
-  > `Data tłumaczenia: 15 maja 1992 r.`
-  * Format numeru `i` pochodzi bezpośrednio z oryginalnych ustawień sekcji pliku roboczego.
-* **2b (Komentarz):** W rozdziale `1. Wstęp` (strona 3) zaznaczyłem frazę `systemy doradcze - Expert Systems` i dodałem komentarz (**Recenzja → Nowy komentarz**):
-  > *„Systemy doradcze (Expert Systems) wspierają decyzje menedżerskie, łącząc bazę wiedzy z regułami wnioskowania.”*
-* **2c (Śledzenie zmian):**
-  1. Włączyłem **Recenzja → Śledź zmiany** (`Ctrl+Shift+E`).
-  2. W rozdziale `3. Tendencje rozwojowe współczesnych systemów informatycznych` (strona 7) zamieniłem wyraz `obecnie` na `współcześnie` oraz dopisałem na końcu akapitu zdanie o chmurze obliczeniowej i analizie dużych zbiorów danych.
-  3. Wyłączyłem przycisk **Śledź zmiany** (zgodnie z poleceniem „Wyłącz śledzenie zmian”). Zarejestrowane modyfikacje pozostają w dokumencie.
-  * **Jak włączyć i wyłączyć widok zmian?** Na wstążce **Recenzja → Śledzenie → Wyświetl do recenzji** wybierasz tryb:
-    * **Wszystkie znaczniki** — wyświetla skreślenia, dopiski i dymki komentarzy.
-    * **Proste znaczniki** — pokazuje tekst końcowy z pionowym paskiem na lewym marginesie.
-    * **Brak znaczników** — ukrywa wszystkie znaczniki zmian.
-    * **Oryginał** — pokazuje treść sprzed edycji.
+### Zadanie 1: Wstawianie i przekształcanie tabel (1a–1d)
+
+* **1a (Konwersja tekstu na tabelę):** Zaznaczyłem 5 niebieskich wierszy rozdziału 4 i skonwertowałem je na tabelę (`Wstawianie → Tabela → Konwertuj tekst na tabelę`). Usunąłem odziedziczone tabulatory z komórek.
+* **1b (Kolumna `L.p.` i pusty wiersz na sumę):** Dodałem z lewej strony kolumnę `L.p.` i ponumerowałem 4 wiersze wydatków autonumerowaniem Worda (`1.`, `2.`, `3.`, `4.`). Na dole dopisałem pusty wiersz na sumę (bez numeracji).
+* **1c (Scalenie `Nazwisko` i `Imię`):** W każdym wierszu scaliłem komórki `Nazwisko` i `Imię` oraz usunąłem nadmiarowe znaki akapitu. Każde imię i nazwisko zajmuje dokładnie jeden wiersz.
+* **1d (Trzy puste tabele):** Pod tabelą wydatków utworzyłem 3 oddzielne puste tabele:
+  1. **Tabela 2** (`4 × 4`) – wariant z zaznaczeniem rozmiaru.
+  2. **Tabela 3** (`3 × 5`) – wariant `Wstaw tabelę…`.
+  3. **Tabela 4** (`3 × 3`) – wariant `Rysuj tabelę…`.
+
+### Zadanie 2: Formatowanie i sortowanie tabel (2a–2h)
+
+* **2a (Predefiniowane style):** Zastosowałem 3 różne wbudowane style tabel do pustych tabel:
+  * Tabela 2: `Jasna siatka — akcent 1`,
+  * Tabela 3: `Kolorowa siatka — akcent 2`,
+  * Tabela 4: `Jasna siatka — akcent 3`.
+* **2b (Krawędzie i cieniowanie bez użycia stylów):** Tabeli wydatków (`Tabela 1`) nadałem bezpośrednie formatowanie:
+  * jasnoszare cieniowanie pierwszego wiersza (`#D9D9D9`),
+  * kropkowane krawędzie wewnętrzne (poziome i pionowe, `0,75 pkt`),
+  * podwójne krawędzie zewnętrzne ze wszystkich czterech stron (`0,75 pkt`).
+* **2c (Szerokości kolumn):** Wyłączyłem autodopasowanie i ustawiłem szerokości dokładnie pod zawartość (łączna szerokość `15,0 cm` = szerokość tekstu na stronie):
+
+| Kolumna | Szerokość | Wyrównanie w wierszach danych |
+| :--- | :---: | :--- |
+| `L.p.` | **`1,2 cm`** | Wyśrodkowane |
+| `Nazwisko Imię` | **`4,0 cm`** | Do lewej (każda osoba w 1 wierszu) |
+| `Wydatek` | **`7,6 cm`** | Do lewej |
+| `Kwota` | **`2,2 cm`** | **Do prawej** |
+
+* **2d (Wysokość pierwszego wiersza):** Ustawiłem wysokość wiersza nagłówkowego na **dokładnie `1 cm`** (`wdRowHeightExactly`) oraz wyśrodkowałem jego tekst w pionie i poziomie.
+* **2e (Wyrównanie w komórkach):** Wyśrodkowałem kolumnę `L.p.`, wyrównałem teksty do lewej, a kolumnę `Kwota` do prawej.
+* **2f (Sortowanie alfabetyczne):** Posortowałem 4 wiersze wydatków rosnąco według nazwiska (zachowując nagłówek na górze i pusty wiersz sumy na dole):
+  1. `Granger Hermiona` – `5.345,50`
+  2. `Malfoy Draco` – `50,00`
+  3. `Potter Harry` – `4.234,00`
+  4. `Weasley Ron` – `999,99`
+* **2g (Zwężona i wyśrodkowana tabela):** W Tabeli 4 ustawiłem 3 kolumny po `2,0 cm` (łączna szerokość **`6,0 cm`** — mniej niż połowa szerokości tekstu `7,5 cm`) oraz wyśrodkowałem tabelę poziomo we właściwościach tabeli.
+* **2h (Narzędzia tabel):** Karty **Projekt tabeli** i **Układ** zawierają ponadto m.in. powtarzanie wierszy nagłówka na kolejnej stronie, dzielenie tabeli, konwersję tabeli z powrotem na tekst oraz wstawianie formuł (`=SUM(ABOVE)`).
+
+### Zadanie 3: Podpisy i spis tabel (3a–3b)
+
+* **3a:** Nad wszystkimi czterema tabelami wstawiłem automatyczne podpisy (`Odwołania → Wstaw podpis`) z etykietą `Tabela` (`Tabela 1` – `Tabela 4`).
+* **3b:** Na stronie 12 wstawiłem automatyczny **Spis tabel** (`{ TOC \h \z \c "Tabela" }`) z numerami stron.
+
+---
+
+## 8. Temat W5 – Cytaty i ilustracje
+
+### Zadanie 1: Cytowania i bibliografia (1a–1c)
+
+* **1a–1b (Źródła, styl Harvard i dwa pierwsze cytowania):** Ustawiłem styl bibliografii **`Harvard — Anglia`** i zdefiniowałem w menedżerze źródeł książkę oraz artykuł z czasopisma, a następnie wstawiłem ich cytowania w treści dokumentu:
+  1. **Książka (`Lau20`):** Laudon, K. C. i Laudon, J. P., 2020. *Management Information Systems: Managing the Digital Firm*. Harlow: Pearson → cytowanie `(Laudon & Laudon, 2020)` w rozdziale `2.4 Systemy MIS` (str. 5).
+  2. **Artykuł z czasopisma (`Por85`):** Porter, M. E. i Millar, V. E., 1985. *How Information Gives You Competitive Advantage*. Harvard Business Review, 63(4), pp. 149-160 → cytowanie `(Porter & Millar, 1985)` w rozdziale `2.5 Systemy DSS` (str. 5).
+* **1c (Trzecie źródło i automatyczna bibliografia):** Dodałem trzecie źródło literaturowe:
+  3. **Książka (`Kis14`):** Kisielnicki, J., 2014. *MIS – Systemy informatyczne zarządzania*. Warszawa: Wydawnictwo Placet → cytowanie `(Kisielnicki, 2014)` w rozdziale `2.7 Systemy ESS` (str. 6).
+  * Na końcu dokumentu (str. 12) wstawiłem automatyczne pole `{ BIBLIOGRAPHY }` i zaktualizowałem je ze wszystkimi 3 pozycjami w stylu Harvard.
+
+### Zadanie 2: Symbole, rysunki i wzory matematyczne (2a–2e)
+
+* **2a (Symbole):** Na stronie 9 wstawiłem znaki z czcionek **Symbol** (`α β γ Δ Σ Ω ∞ ≤ ≥ ±`) oraz **Wingdings** (`✉ ☎ ✂ ✎ ✔ ★ ☺ 💾`).
+* **2e (Własne równanie poniżej symboli):** Bezpośrednio pod symbolami zbudowałem od zera własne równanie matematyczne OMML (bez gotowych szablonów):
+  $$C_{IT} = \sum_{i=1}^{n} \left( \frac{k_i \cdot w_i}{\sqrt{1 + r^i}} \right)$$
+* **2b (Cztery ilustracje z grupy `Wstawianie → Ilustracje`):**
+  * **Obrazek (`Rys. 1`, str. 9):** grafika prezentująca piramidę systemów informatycznych w organizacji (TPS → OAS/KWS → MIS/DSS → ESS).
+  * **Obiekt clipart (`Rys. 2`, str. 9):** wektorowa grafika SVG przedstawiająca stanowisko analityczne menedżera IT.
+  * **Wykres (`Rys. 3`, str. 10):** natywny wykres kolumnowy Worda z osadzonym arkuszem danych dla posortowanych wydatków z rozdziału 4 (`5 345,50 zł`, `50,00 zł`, `4 234,00 zł`, `999,99 zł`).
+  * **Zrzut fragmentu ekranu (`Rys. 4`, str. 10):** wycinek ekranu przedstawiający sformatowaną tabelę wydatków.
+* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5`, str. 10):** Narysowałem 5 kształtów (`1. Dane (TPS)` → `2. Raporty (MIS)` → `3. Analiza (DSS)` → `4. Strategia (ESS)` → `5. Decyzja IT`) połączonych 4 strzałkami, zaznaczyłem wszystkie 9 obiektów, zgrupowałem je w jeden obiekt i przeskalowałem całość z `12,4 cm` do `14,4 cm`.
+* **2d (Schemat organizacyjny SmartArt – `Rys. 6`, str. 11):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes Zarządu** → **Wiceprezes ds. IT** i **Wiceprezes ds. Finansów** → czterej **Dyrektorzy**.
+
+### Zadanie 3: Podpisy i spis rysunków (3a–3b)
+
+* **3a:** Utworzyłem etykietę podpisu **`Rys.`** i wstawiłem automatyczne podpisy pod wszystkimi 6 ilustracjami (`Rys. 1` – `Rys. 6`).
+* **3b:** Na stronie 12 wstawiłem automatyczny **Spis rysunków** (`{ TOC \h \z \c "Rys." }`) z numerami stron.
+
+---
+
+## 9. Temat W6 – Układ strony i drukowanie
+
+### Zadanie 1: Nagłówki i stopki (1a–1e)
+
+Włączyłem opcje **Inne na pierwszej stronie** (`DifferentFirstPageHeaderFooter`) oraz **Inne na stronach parzystych i nieparzystych** (`OddAndEvenPagesHeaderFooter`).
+
+* **1a (Pierwsza strona):** Nagłówek i stopka strony 1 pozostają całkowicie puste.
+* **1b–1c (Nagłówek dalszych stron w jednym akapicie i jednym wierszu):** Ustawiłem dwa tabulatory dla szerokości tekstu `15,0 cm` (wyśrodkowany na `7,5 cm` oraz do prawej na `15,0 cm`):
+  * **Strony parzyste (2, 4, 6, 8, 10, 12):** po lewej `{ PAGE } z { NUMPAGES }` (np. `2 z 12`), na środku `Filip Stankiewicz`, po prawej automatyczne pole daty `{ DATE \@ "dd.MM.yyyy" }`.
+  * **Strony nieparzyste (3, 5, 7, 9, 11):** po lewej pole daty `{ DATE \@ "dd.MM.yyyy" }`, na środku `Filip Stankiewicz`, po prawej `{ PAGE } z { NUMPAGES }` (np. `3 z 12`).
+* **1d (Stopka):** Na środku stopki stron parzystych i nieparzystych wpisałem wyraz **`ROBOCZY`**.
+* **1e (Wstążka projektowania nagłówka i stopki):** Zawiera ponadto przyciski nawigacji między sekcjami (`Poprzedni` / `Następny`), opcję `Połącz z poprzednim`, zmianę odległości nagłówka i stopki od krawędzi strony oraz szybkie wstawianie informacji o dokumencie (autor, nazwa pliku, tytuł).
+
+### Zadanie 2: Widok Backstage i układ strony (2a–2e)
+
+* **2a–2c (Drukowanie w widoku Backstage):** W menu **Plik → Drukuj** sprawdzasz podgląd wszystkich 12 stron suwakiem po prawej stronie. W panelu ustawień zmieniasz orientację (pionowa/pozioma), zakres stron (np. `2-5`, bieżąca strona) oraz tryb drukowania dwustronnego (**Drukuj dwustronnie – przerzucaj strony wzdłuż długiej krawędzi**).
+* **2d (Marginesy lustrzane):** Włączyłem **Marginesy lustrzane** (`MirrorMargins`) dla drukowania dwustronnego:
+  * margines **wewnętrzny** (na oprawę): **`4,0 cm`** (lewy na stronach nieparzystych, prawy na parzystych),
+  * margines **zewnętrzny**: **`2,0 cm`**,
+  * marginesy górny i dolny: po `2,5 cm` (nagłówek i stopka w odległości `1,25 cm` od krawędzi).
+* **2e (Pozostałe plansze widoku Backstage):**
+  * **Informacje:** właściwości dokumentu (autor, tytuł, liczba stron, data modyfikacji), ochrona pliku oraz **Historia wersji**.
+  * **Udostępnij → E-mail:** wysłanie pliku jako załącznik DOCX lub PDF.
+  * **Eksportuj → Utwórz dokument PDF/XPS** (lub **Zapisz jako → PDF**): zapis gotowego dokumentu do pliku PDF.

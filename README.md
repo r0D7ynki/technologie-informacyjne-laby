@@ -6,22 +6,26 @@ Repozytorium zbiera materiały, instrukcje oraz gotowe pliki robocze z przedmiot
 
 Zakres obejmuje dwie części:
 * **Część I – Microsoft Excel (`E1–E9`):** [`E1-E3/`](./E1-E3/), [`E4-E6/`](./E4-E6/), [`E7-E9/`](./E7-E9/) oraz [`INSTRUKCJA-KROK-PO-KROKU.md`](./INSTRUKCJA-KROK-PO-KROKU.md).
-* **Część II – Microsoft Word (`W1–W3`):** [`word/`](./word/) oraz szczegółowy przewodnik [`word/README.md`](./word/README.md).
+* **Część II – Microsoft Word (`W1–W6`):** [`word/`](./word/) oraz szczegółowy przewodnik [`word/README.md`](./word/README.md).
 
 ---
 
 ## Struktura katalogów
 
 ### 📁 [`word/`](./word/)
-Część II (Edytor tekstu): formatowanie tekstu i akapitów, tabulatory ze znakiem wiodącym, style, spis treści, korekta, przypisy, komentarze i śledzenie zmian.
-* **`TI.2_Word.W1+W2+W3_InstrukcjaLab.pdf`** – pełna treść zadań laboratoryjnych W1, W2 i W3.
-* **`TI.2_Word.Wx_PlikRoboczy.docx`** – gotowy dokument zaliczeniowy z wykonanymi elementami do oddania.
-* **`README.md`** – przewodnik krok po kroku z uzasadnieniem każdej decyzji i odpowiedziami na pytania z PDF-a.
+Część II (Edytor tekstu): formatowanie tekstu, style, spis treści, korekta, tabele, cytowania Harvard, ilustracje, SmartArt, nagłówki, stopki i marginesy lustrzane.
+* **`TI.2_Word.W1+W2+W3_InstrukcjaLab.pdf`** – treść zadań laboratoryjnych W1, W2 i W3.
+* **`TI.2_Word.W4+W5+W6_InstrukcjaLab.pdf`** – treść zadań laboratoryjnych W4, W5 i W6.
+* **`TI.2_Word.Wx_PlikRoboczy.docx`** – gotowy dokument zaliczeniowy z kompletem zadań W1–W6.
+* **`README.md`** – przewodnik krok po kroku po wszystkich zadaniach W1–W6.
 
 **Zakres tematyczny:**
-* **W1:** formatowanie znaków i akapitów, lista punktowana i wielopoziomowa, kolumnowe ułożenie niebieskich danych tabulatorami (wyrównanie „Kwoty” do prawej z kropką wiodącą).
+* **W1:** formatowanie znaków i akapitów, lista punktowana i wielopoziomowa, kolumnowe ułożenie niebieskich danych tabulatorami.
 * **W2:** style `Nagłówek 1–3`, modyfikacja `Nagłówka 1`, nowy styl `StylFantazyjny`, strona ze spisem treści oraz jego aktualizacja po zmianie tytułu rozdziału 3.
 * **W3:** języki sprawdzania, poprawa błędów pisowni i gramatyki, Znajdź/Zamień, przypis dolny na stronie tytułowej, komentarz we Wstępie i zarejestrowane śledzenie zmian.
+* **W4:** konwersja danych na tabelę, kolumna `L.p.` z autonumerowaniem, scalenie `Nazwisko Imię`, sortowanie, formatowanie krawędzi, 3 puste tabele ze stylami, tabela zwężona i wyśrodkowana, podpisy `Tabela` i spis tabel.
+* **W5:** 3 źródła i cytowania w stylu `Harvard — Anglia`, automatyczna bibliografia, symbole `Symbol`/`Wingdings`, własne równanie, obrazek, clipart SVG, wykres, wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami, schemat organizacyjny SmartArt, podpisy `Rys.` i spis rysunków.
+* **W6:** pusta pierwsza strona, różne nagłówki stron parzystych i nieparzystych (`{PAGE} z {NUMPAGES}`, imię i nazwisko, pole `{DATE}`), stopka `ROBOCZY`, marginesy lustrzane `4 cm` i `2 cm` oraz widok Backstage.
 
 ---
 
