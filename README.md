@@ -17,7 +17,7 @@ Część II (Edytor tekstu): formatowanie tekstu, style, spis treści, korekta, 
 * **`TI.2_Word.W1+W2+W3_InstrukcjaLab.pdf`** – treść zadań laboratoryjnych W1, W2 i W3.
 * **`TI.2_Word.W4+W5+W6_InstrukcjaLab.pdf`** – treść zadań laboratoryjnych W4, W5 i W6.
 * **`TI.2_Word.Wx_PlikRoboczy.docx`** – gotowy dokument zaliczeniowy z kompletem zadań W1–W6.
-* **`README.md`** – przewodnik krok po kroku po wszystkich zadaniach W1–W6.
+* **`README.md`** – ściąga krok po kroku do każdego podpunktu W1–W6 (dokładne ścieżki w Wordzie i odpowiedzi na pytania).
 
 **Zakres tematyczny:**
 * **W1:** formatowanie znaków i akapitów, lista punktowana i wielopoziomowa, kolumnowe ułożenie niebieskich danych tabulatorami.
