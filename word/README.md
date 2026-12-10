@@ -35,22 +35,23 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
 | Strona | Układ nagłówka / marginesów | Co znajdziesz na stronie |
 | :---: | :--- | :--- |
 | **1** | Pierwsza strona — **pusty nagłówek i stopka** | Automatyczny **Spis treści** (poziomy 1–3, zaktualizowany). |
-| **2** | Parzysta (`2 z 11` po lewej, data po prawej) | Akapity i listy z **W1.2**, blok tytułowy, `StylFantazyjny` oraz **przypis dolny `i`**. |
-| **3** | Nieparzysta (data po lewej, `3 z 11` po prawej) | `StylFantazyjny`, **1. Wstęp** (z **komentarzem `[FS1]`**) i **2. Typy systemów informatycznych**. |
-| **4** | Parzysta (`4 z 11` po lewej) | Podrozdziały **2.1–2.3** (`Nagłówek 2`). |
-| **5** | Nieparzysta (`5 z 11` po prawej) | Podrozdziały **2.4–2.6.2** z cytowaniami **`(Kisielnicki, 2014)`** i **`(Kowalski, 2023)`**. |
-| **6** | Parzysta (`6 z 11` po lewej) | Podrozdziały **2.6.3–2.7** z cytowaniem **`(Tolkien, 2012)`**. |
-| **7** | Nieparzysta (`7 z 11` po prawej) | Rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** (ze **Śledzeniem zmian**). |
-| **8** | Parzysta (`8 z 11` po lewej) | Rozdział **4. Wysokie koszty menadżerów IT**, **Tabela 1** (`Wykaz pracowników`), **Tabela 2** (`tab1`) i **Tabela 3** (`tab2`). |
-| **9** | Nieparzysta (`9 z 11` po prawej) | **Tabela 4** (`tab3` – zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (`domek`) i **Rys. 2** (`kawa`). |
-| **10** | Parzysta (`10 z 11` po lewej) | **Rys. 3** (`wykres`), **Rys. 4** (`wycinek`), **Rys. 5** (`kształty` – 5 podstawowych kształtów z liniami) i **Rys. 6** (`schemat` – SmartArt). |
-| **11** | Nieparzysta (`11 z 11` po prawej) | Automatyczny **Spis tabel**, automatyczny **Spis rysunków** oraz **Bibliografia** (styl Harvard). |
+| **2** | Parzysta (`2 z 12` po lewej, data po prawej) | Akapity i listy z **W1.2**, blok tytułowy, `StylFantazyjny` oraz **przypis dolny `i`**. |
+| **3** | Nieparzysta (data po lewej, `3 z 12` po prawej) | `StylFantazyjny`, **1. Wstęp** (z **komentarzem `[FS1]`**) i **2. Typy systemów informatycznych**. |
+| **4** | Parzysta (`4 z 12` po lewej) | Podrozdziały **2.1–2.3** (`Nagłówek 2`). |
+| **5** | Nieparzysta (`5 z 12` po prawej) | Podrozdziały **2.4–2.6.2** z cytowaniami **`(Kisielnicki, 2014)`** i **`(Kowalski, 2023)`**. |
+| **6** | Parzysta (`6 z 12` po lewej) | Podrozdziały **2.6.3–2.7** z cytowaniem **`(Tolkien, 2012)`**. |
+| **7** | Nieparzysta (`7 z 12` po prawej) | Rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** (ze **Śledzeniem zmian**). |
+| **8** | Parzysta (`8 z 12` po lewej) | Rozdział **4. Wysokie koszty menadżerów IT**, **Tabela 1** (`Wykaz pracowników`), **Tabela 2** (`tab1`) i **Tabela 3** (`tab2`). |
+| **9** | Nieparzysta (`9 z 12` po prawej) | **Tabela 4** (`tab3` – zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (`domek`) i **Rys. 2** (`kawa`). |
+| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (`wykres`), **Rys. 4** (`wycinek`) i **Rys. 5** (`kształty` – 5 podstawowych kształtów na szerokość strony). |
+| **11** | Nieparzysta (`11 z 12` po prawej) | **Rys. 6** (`schemat` – pionowy schemat organizacyjny SmartArt). |
+| **12** | Parzysta (`12 z 12` po lewej) | Automatyczny **Spis tabel**, automatyczny **Spis rysunków** oraz **Bibliografia** (styl Harvard). |
 
 ### Statystyka wyrazów (porównanie etapów)
 
 | Parametr | Oryginał | Po W1–W3 | Gotowy plik (po W1–W6) |
 | :--- | :---: | :---: | :---: |
-| Strony | 5 | 8 | **11** |
+| Strony | 5 | 8 | **12** |
 | Wyrazy | 1 168 | 1 386 | **1 521** |
 | Znaki (bez spacji) | 8 276 | 9 469 | **10 096** |
 | Znaki (ze spacjami) | 9 415 | 10 800 | **11 529** |
@@ -152,7 +153,7 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
   * `Tabela 2. tab1`
   * `Tabela 3. tab2`
   * `Tabela 4. tab3`
-* **3b:** Na stronie 11 wstawiłem automatyczny **Spis tabel** (`{ TOC \h \z \c "Tabela" }`) z numerami stron.
+* **3b:** Na stronie 12 wstawiłem automatyczny **Spis tabel** (`{ TOC \h \z \c "Tabela" }`) z numerami stron.
 
 ---
 
@@ -165,7 +166,7 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
   2. **Artykuł z czasopisma (`Kow23`):** Kowalski, M., 2023. *Bezpieczeństwo danych w systemach biurowych*. Komputer Świat, Issue 6, pp. 40-44 → cytowanie `(Kowalski, 2023)` w rozdziale `2.5 Systemy DSS` (str. 5).
 * **1c (Trzecie źródło i automatyczna bibliografia):** Dodałem trzecie źródło literaturowe:
   3. **Książka (`Tol12`):** Tolkien, J. R. R., 2012. *Hobbit, czyli tam i z powrotem*. Warszawa: Iskry → cytowanie `(Tolkien, 2012)` w rozdziale `2.7 Systemy ESS` (str. 6).
-  * Na końcu dokumentu (str. 11) wstawiłem automatyczne pole `{ BIBLIOGRAPHY }` i zaktualizowałem je ze wszystkimi 3 pozycjami w stylu Harvard.
+  * Na końcu dokumentu (str. 12) wstawiłem automatyczne pole `{ BIBLIOGRAPHY }` i zaktualizowałem je ze wszystkimi 3 pozycjami w stylu Harvard.
 
 ### Zadanie 2: Symbole, rysunki i wzory matematyczne (2a–2e)
 
@@ -177,13 +178,13 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
   * **Obiekt clipart (`Rys. 2. kawa`, str. 9):** prosty klasyczny clipart z czerwonym kubkiem kawy.
   * **Wykres (`Rys. 3. wykres`, str. 10):** natywny wykres kolumnowy Worda przedstawiający przykładowe miesięczne wydatki (`Jedzenie: 850 zł`, `Mieszkanie: 1400 zł`, `Transport: 120 zł`, `Rozrywka: 300 zł`).
   * **Zrzut fragmentu ekranu (`Rys. 4. wycinek`, str. 10):** wycinek ekranu z fragmentem instrukcji zadania W5.2.
-* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5. kształty`, str. 10):** Wstawiłem w jednym rzędzie 5 podstawowych kształtów w domyślnym niebieskim kolorze Worda (prostokąt, owal, trójkąt, romb, zaokrąglony prostokąt) połączonych 4 prostymi strzałkami, zgrupowałem wszystkie 9 obiektów i zmniejszyłem grupę do `11,5 cm`.
-* **2d (Schemat organizacyjny SmartArt – `Rys. 6. schemat`, str. 10):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes** → **Wiceprezes ds. Sprzedaży** i **Wiceprezes ds. Technicznych** → **Dyrektor Marketingu**, **Dyrektor Handlowy**, **Dyrektor Produkcji**, **Dyrektor IT**.
+* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5. kształty`, str. 10):** Wstawiłem w jednym rzędzie 5 podstawowych kształtów w domyślnym niebieskim kolorze Worda (prostokąt, owal, trójkąt, romb, zaokrąglony prostokąt) połączonych 4 prostymi strzałkami, zgrupowałem wszystkie 9 obiektów i powiększyłem grupę na niemal pełną szerokość strony (`14,5 cm`).
+* **2d (Schemat organizacyjny SmartArt – `Rys. 6. schemat`, str. 11):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes** → **Wiceprezes ds. Sprzedaży** i **Wiceprezes ds. Technicznych** → **Dyrektor Marketingu**, **Dyrektor Handlowy**, **Dyrektor Produkcji**, **Dyrektor IT**.
 
 ### Zadanie 3: Podpisy i spis rysunków (3a–3b)
 
 * **3a:** Utworzyłem etykietę podpisu **`Rys.`** i wstawiłem krótkie podpisy pod wszystkimi 6 ilustracjami (`domek`, `kawa`, `wykres`, `wycinek`, `kształty`, `schemat`).
-* **3b:** Na stronie 11 wstawiłem automatyczny **Spis rysunków** (`{ TOC \h \z \c "Rys." }`) z numerami stron.
+* **3b:** Na stronie 12 wstawiłem automatyczny **Spis rysunków** (`{ TOC \h \z \c "Rys." }`) z numerami stron.
 
 ---
 
@@ -195,14 +196,14 @@ Włączyłem opcje **Inne na pierwszej stronie** (`DifferentFirstPageHeaderFoote
 
 * **1a (Pierwsza strona):** Nagłówek i stopka strony 1 pozostają całkowicie puste.
 * **1b–1c (Nagłówek dalszych stron w jednym akapicie i jednym wierszu):** Ustawiłem dwa tabulatory dla szerokości tekstu `15,0 cm` (wyśrodkowany na `7,5 cm` oraz do prawej na `15,0 cm`):
-  * **Strony parzyste (2, 4, 6, 8, 10):** po lewej `{ PAGE } z { NUMPAGES }` (np. `2 z 11`), na środku `Filip Stankiewicz`, po prawej automatyczne pole daty `{ DATE \@ "dd.MM.yyyy" }`.
-  * **Strony nieparzyste (3, 5, 7, 9, 11):** po lewej pole daty `{ DATE \@ "dd.MM.yyyy" }`, na środku `Filip Stankiewicz`, po prawej `{ PAGE } z { NUMPAGES }` (np. `3 z 11`).
+  * **Strony parzyste (2, 4, 6, 8, 10, 12):** po lewej `{ PAGE } z { NUMPAGES }` (np. `2 z 12`), na środku `Filip Stankiewicz`, po prawej automatyczne pole daty `{ DATE \@ "dd.MM.yyyy" }`.
+  * **Strony nieparzyste (3, 5, 7, 9, 11):** po lewej pole daty `{ DATE \@ "dd.MM.yyyy" }`, na środku `Filip Stankiewicz`, po prawej `{ PAGE } z { NUMPAGES }` (np. `3 z 12`).
 * **1d (Stopka):** Na środku stopki stron parzystych i nieparzystych wpisałem wyraz **`ROBOCZY`**.
 * **1e (Wstążka projektowania nagłówka i stopki):** Zawiera ponadto przyciski nawigacji między sekcjami (`Poprzedni` / `Następny`), opcję `Połącz z poprzednim`, zmianę odległości nagłówka i stopki od krawędzi strony oraz szybkie wstawianie informacji o dokumencie (autor, nazwa pliku, tytuł).
 
 ### Zadanie 2: Widok Backstage i układ strony (2a–2e)
 
-* **2a–2c (Drukowanie w widoku Backstage):** W menu **Plik → Drukuj** sprawdzasz podgląd wszystkich 11 stron suwakiem po prawej stronie. W panelu ustawień zmieniasz orientację (pionowa/pozioma), zakres stron (np. `2-5`, bieżąca strona) oraz tryb drukowania dwustronnego (**Drukuj dwustronnie – przerzucaj strony wzdłuż długiej krawędzi**).
+* **2a–2c (Drukowanie w widoku Backstage):** W menu **Plik → Drukuj** sprawdzasz podgląd wszystkich 12 stron suwakiem po prawej stronie. W panelu ustawień zmieniasz orientację (pionowa/pozioma), zakres stron (np. `2-5`, bieżąca strona) oraz tryb drukowania dwustronnego (**Drukuj dwustronnie – przerzucaj strony wzdłuż długiej krawędzi**).
 * **2d (Marginesy lustrzane):** Włączyłem **Marginesy lustrzane** (`MirrorMargins`) dla drukowania dwustronnego:
   * margines **wewnętrzny** (na oprawę): **`4,0 cm`** (lewy na stronach nieparzystych, prawy na parzystych),
   * margines **zewnętrzny**: **`2,0 cm`**,
