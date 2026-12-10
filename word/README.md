@@ -22,7 +22,7 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
   * **W2.1–W2.3:** style `Nagłówek 1–3`, zmodyfikowany `Nagłówek 1`, nowy styl `StylFantazyjny`, strona ze spisem treści i jego aktualizacja.
   * **W3.1–W3.2:** język angielski dla angielskich pojęć, poprawa pisowni i gramatyki, Znajdź/Zamień, przypis dolny, komentarz we Wstępie i zarejestrowane śledzenie zmian (na koniec wyłączone).
   * **W4.1–W4.3:** konwersja niebieskich danych na tabelę wydatków, kolumna `L.p.` z autonumerowaniem, pusty wiersz na sumę, scalenie `Nazwisko Imię`, sortowanie alfabetyczne, ręczne krawędzie i cieniowanie, 3 puste tabele ze stylami, tabela zwężona i wyśrodkowana, podpisy `Tabela` oraz automatyczny spis tabel.
-  * **W5.1–W5.3:** 3 źródła w stylu `Harvard — Anglia`, 3 cytowania w tekście, automatyczna bibliografia, symbole (`Symbol`, `Wingdings`), własne równanie matematyczne, obrazek (domek hobbita), clipart (kubek kawy), wykres miesięcznych wydatków, odręczny wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami (plan dnia), schemat organizacyjny SmartArt, podpisy `Rys.` i automatyczny spis rysunków.
+  * **W5.1–W5.3:** 3 źródła w stylu `Harvard — Anglia`, 3 cytowania w tekście, automatyczna bibliografia, symbole (`Symbol`, `Wingdings`), proste własne równanie matematyczne, obrazek (domek hobbita), clipart (kubek kawy), wykres miesięcznych wydatków, wycinek ekranu (zrzut fragmentu instrukcji), 5 zgrupowanych kształtów podstawowych połączonych liniami ze strzałką, schemat organizacyjny SmartArt, podpisy `Rys.` i automatyczny spis rysunków.
   * **W6.1–W6.2d:** pusta pierwsza strona, różne nagłówki stron parzystych i nieparzystych (`{PAGE} z {NUMPAGES}`, `Filip Stankiewicz`, pole `{DATE}`), stopka `ROBOCZY` oraz marginesy lustrzane `4 cm` i `2 cm`.
 * **Ćwiczenia interfejsowe (nie zostawiają śladu w `.docx`, opisałem je poniżej):**
   * **W1.1 (a–b), W1.2f, W2.1 (b–c), W2.2a, W3.1 (d–e):** przegląd widoku, szablonów, znaków niedrukowalnych, tezaurusa i statystyki wyrazów.
@@ -43,7 +43,7 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
 | **7** | Nieparzysta (`7 z 12` po prawej) | Rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** (ze **Śledzeniem zmian**). |
 | **8** | Parzysta (`8 z 12` po lewej) | Rozdział **4. Wysokie koszty menadżerów IT**, **Tabela 1** (wydatki) oraz **Tabela 2** i **Tabela 3**. |
 | **9** | Nieparzysta (`9 z 12` po prawej) | **Tabela 4** (zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (domek hobbita) i **Rys. 2** (clipart kawy). |
-| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (wykres wydatków), **Rys. 4** (odręczny wycinek ekranu) i **Rys. 5** (5 zgrupowanych kształtów – plan dnia). |
+| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (wykres wydatków), **Rys. 4** (wycinek ekranu) i **Rys. 5** (5 zgrupowanych kształtów podstawowych połączonych liniami). |
 | **11** | Nieparzysta (`11 z 12` po prawej) | **Rys. 6** – pionowy **schemat organizacyjny firmy (SmartArt)**. |
 | **12** | Parzysta (`12 z 12` po lewej) | Automatyczny **Spis tabel**, automatyczny **Spis rysunków** oraz **Bibliografia** (styl Harvard). |
 
@@ -52,9 +52,9 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
 | Parametr | Oryginał | Po W1–W3 | Gotowy plik (po W1–W6) |
 | :--- | :---: | :---: | :---: |
 | Strony | 5 | 8 | **12** |
-| Wyrazy | 1 168 | 1 386 | **1 566** |
-| Znaki (bez spacji) | 8 276 | 9 469 | **10 390** |
-| Znaki (ze spacjami) | 9 415 | 10 800 | **11 875** |
+| Wyrazy | 1 168 | 1 386 | **1 551** |
+| Znaki (bez spacji) | 8 276 | 9 469 | **10 324** |
+| Znaki (ze spacjami) | 9 415 | 10 800 | **11 787** |
 | Akapity | 45 | 71 | **115** |
 | Wiersze | 188 | 224 | **331** |
 | Tabele | 0 | 0 | **4** |
@@ -170,15 +170,15 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
 
 ### Zadanie 2: Symbole, rysunki i wzory matematyczne (2a–2e)
 
-* **2a (Symbole):** Na stronie 9 wstawiłem znaki z czcionek **Symbol** (`α β Ω π ∞ ± ≤ ≥`) oraz **Wingdings** (`✉ ☎ ✂ ✈ ★ ☺ ✌`).
-* **2e (Własne równanie poniżej symboli):** Bezpośrednio pod symbolami zbudowałem od zera własne równanie matematyczne OMML (bez gotowych szablonów):
-  $$f(x) = \frac{2x^3 - 5x + 1}{\sqrt{x^2 + 4}}$$
+* **2a (Symbole):** Na stronie 9 wstawiłem po 4 znaki z czcionek **Symbol** (`α β Ω ∞`) oraz **Wingdings** (`✉ ☎ ★ ☺`).
+* **2e (Własne równanie poniżej symboli):** Bezpośrednio pod symbolami zbudowałem od zera proste własne równanie matematyczne OMML (bez gotowych szablonów):
+  $$y = \frac{2x + 5}{x^2 + 1}$$
 * **2b (Cztery ilustracje z grupy `Wstawianie → Ilustracje`):**
   * **Obrazek (`Rys. 1`, str. 9):** zdjęcie domku hobbita w Shire.
   * **Obiekt clipart (`Rys. 2`, str. 9):** prosty klasyczny clipart z czerwonym kubkiem kawy.
   * **Wykres (`Rys. 3`, str. 10):** natywny wykres kolumnowy Worda przedstawiający przykładowe miesięczne wydatki (`Jedzenie: 850 zł`, `Mieszkanie: 1400 zł`, `Transport: 120 zł`, `Rozrywka: 300 zł`).
-  * **Zrzut fragmentu ekranu (`Rys. 4`, str. 10):** odręczny wycinek ekranu (nieregularny obrys) z fragmentem bloku tytułowego dokumentu.
-* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5`, str. 10):** Narysowałem dwuwierszowy schemat planu dnia złożony z 5 kształtów (`Pobudka → Kawa → Zajęcia ↓ Obiad → Odpoczynek`) połączonych 4 strzałkami, zaznaczyłem wszystkie 9 obiektów, zgrupowałem je i powiększyłem grupę z `10,5 cm` do `12,6 cm`.
+  * **Zrzut fragmentu ekranu (`Rys. 4`, str. 10):** wycinek ekranu z fragmentem instrukcji zadania W5.2.
+* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5`, str. 10):** Wstawiłem 5 podstawowych kształtów bez tekstu (prostokąt, owal, trójkąt, romb, sześciokąt) połączonych 4 liniami ze strzałką, zgrupowałem wszystkie 9 obiektów i powiększyłem grupę do `12,2 cm`.
 * **2d (Schemat organizacyjny SmartArt – `Rys. 6`, str. 11):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes** → **Wiceprezes ds. Sprzedaży** i **Wiceprezes ds. Technicznych** → **Dyrektor Marketingu**, **Dyrektor Handlowy**, **Dyrektor Produkcji**, **Dyrektor IT**.
 
 ### Zadanie 3: Podpisy i spis rysunków (3a–3b)

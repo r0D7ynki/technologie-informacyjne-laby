@@ -24,7 +24,7 @@ Część II (Edytor tekstu): formatowanie tekstu, style, spis treści, korekta, 
 * **W2:** style `Nagłówek 1–3`, modyfikacja `Nagłówka 1`, nowy styl `StylFantazyjny`, strona ze spisem treści oraz jego aktualizacja po zmianie tytułu rozdziału 3.
 * **W3:** języki sprawdzania, poprawa błędów pisowni i gramatyki, Znajdź/Zamień, przypis dolny na stronie tytułowej, komentarz we Wstępie i zarejestrowane śledzenie zmian.
 * **W4:** konwersja danych na tabelę, kolumna `L.p.` z autonumerowaniem, scalenie `Nazwisko Imię`, sortowanie, formatowanie krawędzi, 3 puste tabele ze stylami, tabela zwężona i wyśrodkowana, podpisy `Tabela` i spis tabel.
-* **W5:** 3 źródła i cytowania w stylu `Harvard — Anglia`, automatyczna bibliografia, symbole `Symbol`/`Wingdings`, własne równanie, zdjęcie domku hobbita, clipart kawy, wykres wydatków, odręczny wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami (plan dnia), schemat organizacyjny SmartArt, podpisy `Rys.` i spis rysunków.
+* **W5:** 3 źródła i cytowania w stylu `Harvard — Anglia`, automatyczna bibliografia, symbole `Symbol`/`Wingdings`, proste własne równanie, zdjęcie domku hobbita, clipart kawy, wykres wydatków, wycinek ekranu (fragment instrukcji), 5 zgrupowanych kształtów podstawowych połączonych liniami ze strzałką, schemat organizacyjny SmartArt, podpisy `Rys.` i spis rysunków.
 * **W6:** pusta pierwsza strona, różne nagłówki stron parzystych i nieparzystych (`{PAGE} z {NUMPAGES}`, imię i nazwisko, pole `{DATE}`), stopka `ROBOCZY`, marginesy lustrzane `4 cm` i `2 cm` oraz widok Backstage.
 
 ---
