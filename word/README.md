@@ -22,7 +22,7 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
   * **W2.1–W2.3:** style `Nagłówek 1–3`, zmodyfikowany `Nagłówek 1`, nowy styl `StylFantazyjny`, strona ze spisem treści i jego aktualizacja.
   * **W3.1–W3.2:** język angielski dla angielskich pojęć, poprawa pisowni i gramatyki, Znajdź/Zamień, przypis dolny, komentarz we Wstępie i zarejestrowane śledzenie zmian (na koniec wyłączone).
   * **W4.1–W4.3:** konwersja niebieskich danych na tabelę wydatków, kolumna `L.p.` z autonumerowaniem, pusty wiersz na sumę, scalenie `Nazwisko Imię`, sortowanie alfabetyczne, ręczne krawędzie i cieniowanie, 3 puste tabele ze stylami, tabela zwężona i wyśrodkowana, podpisy `Tabela` oraz automatyczny spis tabel.
-  * **W5.1–W5.3:** 3 źródła w stylu `Harvard — Anglia`, 3 cytowania w tekście, automatyczna bibliografia, symbole (`Symbol`, `Wingdings`), własne równanie matematyczne, obrazek, clipart SVG, wykres kolumnowy, wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami, schemat organizacyjny SmartArt, podpisy `Rys.` i automatyczny spis rysunków.
+  * **W5.1–W5.3:** 3 źródła w stylu `Harvard — Anglia`, 3 cytowania w tekście, automatyczna bibliografia, symbole (`Symbol`, `Wingdings`), własne równanie matematyczne, obrazek (domek hobbita), clipart (kubek kawy), wykres miesięcznych wydatków, odręczny wycinek ekranu, 5 zgrupowanych kształtów ze strzałkami (plan dnia), schemat organizacyjny SmartArt, podpisy `Rys.` i automatyczny spis rysunków.
   * **W6.1–W6.2d:** pusta pierwsza strona, różne nagłówki stron parzystych i nieparzystych (`{PAGE} z {NUMPAGES}`, `Filip Stankiewicz`, pole `{DATE}`), stopka `ROBOCZY` oraz marginesy lustrzane `4 cm` i `2 cm`.
 * **Ćwiczenia interfejsowe (nie zostawiają śladu w `.docx`, opisałem je poniżej):**
   * **W1.1 (a–b), W1.2f, W2.1 (b–c), W2.2a, W3.1 (d–e):** przegląd widoku, szablonów, znaków niedrukowalnych, tezaurusa i statystyki wyrazów.
@@ -38,12 +38,12 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
 | **2** | Parzysta (`2 z 12` po lewej, data po prawej) | Akapity i listy z **W1.2**, blok tytułowy, `StylFantazyjny` oraz **przypis dolny `i`**. |
 | **3** | Nieparzysta (data po lewej, `3 z 12` po prawej) | `StylFantazyjny`, **1. Wstęp** (z **komentarzem `[FS1]`**) i **2. Typy systemów informatycznych**. |
 | **4** | Parzysta (`4 z 12` po lewej) | Podrozdziały **2.1–2.3** (`Nagłówek 2`). |
-| **5** | Nieparzysta (`5 z 12` po prawej) | Podrozdziały **2.4–2.6.2** z cytowaniami **`(Laudon & Laudon, 2020)`** i **`(Porter & Millar, 1985)`**. |
-| **6** | Parzysta (`6 z 12` po lewej) | Podrozdziały **2.6.3–2.7** z cytowaniem **`(Kisielnicki, 2014)`**. |
+| **5** | Nieparzysta (`5 z 12` po prawej) | Podrozdziały **2.4–2.6.2** z cytowaniami **`(Kisielnicki, 2014)`** i **`(Kowalski, 2023)`**. |
+| **6** | Parzysta (`6 z 12` po lewej) | Podrozdziały **2.6.3–2.7** z cytowaniem **`(Tolkien, 2012)`**. |
 | **7** | Nieparzysta (`7 z 12` po prawej) | Rozdział **3. Tendencje rozwojowe współczesnych systemów informatycznych** (ze **Śledzeniem zmian**). |
 | **8** | Parzysta (`8 z 12` po lewej) | Rozdział **4. Wysokie koszty menadżerów IT**, **Tabela 1** (wydatki) oraz **Tabela 2** i **Tabela 3**. |
-| **9** | Nieparzysta (`9 z 12` po prawej) | **Tabela 4** (zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (obrazek) i **Rys. 2** (clipart SVG). |
-| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (wykres), **Rys. 4** (wycinek ekranu) i **Rys. 5** (5 zgrupowanych kształtów ze strzałkami). |
+| **9** | Nieparzysta (`9 z 12` po prawej) | **Tabela 4** (zwężona i wyśrodkowana), symbole **Symbol/Wingdings**, **własne równanie**, **Rys. 1** (domek hobbita) i **Rys. 2** (clipart kawy). |
+| **10** | Parzysta (`10 z 12` po lewej) | **Rys. 3** (wykres wydatków), **Rys. 4** (odręczny wycinek ekranu) i **Rys. 5** (5 zgrupowanych kształtów – plan dnia). |
 | **11** | Nieparzysta (`11 z 12` po prawej) | **Rys. 6** – pionowy **schemat organizacyjny firmy (SmartArt)**. |
 | **12** | Parzysta (`12 z 12` po lewej) | Automatyczny **Spis tabel**, automatyczny **Spis rysunków** oraz **Bibliografia** (styl Harvard). |
 
@@ -52,11 +52,11 @@ Zachowałem całą pracę z etapów W1–W3 (style, spis treści, poprawki korek
 | Parametr | Oryginał | Po W1–W3 | Gotowy plik (po W1–W6) |
 | :--- | :---: | :---: | :---: |
 | Strony | 5 | 8 | **12** |
-| Wyrazy | 1 168 | 1 386 | **1 673** |
-| Znaki (bez spacji) | 8 276 | 9 469 | **11 150** |
-| Znaki (ze spacjami) | 9 415 | 10 800 | **12 754** |
-| Akapity | 45 | 71 | **118** |
-| Wiersze | 188 | 224 | **336** |
+| Wyrazy | 1 168 | 1 386 | **1 566** |
+| Znaki (bez spacji) | 8 276 | 9 469 | **10 390** |
+| Znaki (ze spacjami) | 9 415 | 10 800 | **11 875** |
+| Akapity | 45 | 71 | **115** |
+| Wiersze | 188 | 224 | **331** |
 | Tabele | 0 | 0 | **4** |
 | Źródła bibliografii (Harvard) | 0 | 0 | **3** |
 
@@ -148,7 +148,11 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
 
 ### Zadanie 3: Podpisy i spis tabel (3a–3b)
 
-* **3a:** Nad wszystkimi czterema tabelami wstawiłem automatyczne podpisy (`Odwołania → Wstaw podpis`) z etykietą `Tabela` (`Tabela 1` – `Tabela 4`).
+* **3a:** Nad wszystkimi czterema tabelami wstawiłem automatyczne podpisy (`Odwołania → Wstaw podpis`) z etykietą `Tabela`:
+  * `Tabela 1. Wykaz pracowników i wydatków`
+  * `Tabela 2. Zestawienie 1`
+  * `Tabela 3. Zestawienie 2`
+  * `Tabela 4. Podsumowanie`
 * **3b:** Na stronie 12 wstawiłem automatyczny **Spis tabel** (`{ TOC \h \z \c "Tabela" }`) z numerami stron.
 
 ---
@@ -158,24 +162,24 @@ Na etapie W1–W3 zamieniłem średniki na tabulatory w 5 niebieskich wierszach 
 ### Zadanie 1: Cytowania i bibliografia (1a–1c)
 
 * **1a–1b (Źródła, styl Harvard i dwa pierwsze cytowania):** Ustawiłem styl bibliografii **`Harvard — Anglia`** i zdefiniowałem w menedżerze źródeł książkę oraz artykuł z czasopisma, a następnie wstawiłem ich cytowania w treści dokumentu:
-  1. **Książka (`Lau20`):** Laudon, K. C. i Laudon, J. P., 2020. *Management Information Systems: Managing the Digital Firm*. Harlow: Pearson → cytowanie `(Laudon & Laudon, 2020)` w rozdziale `2.4 Systemy MIS` (str. 5).
-  2. **Artykuł z czasopisma (`Por85`):** Porter, M. E. i Millar, V. E., 1985. *How Information Gives You Competitive Advantage*. Harvard Business Review, 63(4), pp. 149-160 → cytowanie `(Porter & Millar, 1985)` w rozdziale `2.5 Systemy DSS` (str. 5).
+  1. **Książka (`Kis14`):** Kisielnicki, J., 2014. *MIS – Systemy informatyczne zarządzania*. Warszawa: Placet → cytowanie `(Kisielnicki, 2014)` w rozdziale `2.4 Systemy MIS` (str. 5).
+  2. **Artykuł z czasopisma (`Kow23`):** Kowalski, M., 2023. *Bezpieczeństwo danych w systemach biurowych*. Komputer Świat, Issue 6, pp. 40-44 → cytowanie `(Kowalski, 2023)` w rozdziale `2.5 Systemy DSS` (str. 5).
 * **1c (Trzecie źródło i automatyczna bibliografia):** Dodałem trzecie źródło literaturowe:
-  3. **Książka (`Kis14`):** Kisielnicki, J., 2014. *MIS – Systemy informatyczne zarządzania*. Warszawa: Wydawnictwo Placet → cytowanie `(Kisielnicki, 2014)` w rozdziale `2.7 Systemy ESS` (str. 6).
+  3. **Książka (`Tol12`):** Tolkien, J. R. R., 2012. *Hobbit, czyli tam i z powrotem*. Warszawa: Iskry → cytowanie `(Tolkien, 2012)` w rozdziale `2.7 Systemy ESS` (str. 6).
   * Na końcu dokumentu (str. 12) wstawiłem automatyczne pole `{ BIBLIOGRAPHY }` i zaktualizowałem je ze wszystkimi 3 pozycjami w stylu Harvard.
 
 ### Zadanie 2: Symbole, rysunki i wzory matematyczne (2a–2e)
 
-* **2a (Symbole):** Na stronie 9 wstawiłem znaki z czcionek **Symbol** (`α β γ Δ Σ Ω ∞ ≤ ≥ ±`) oraz **Wingdings** (`✉ ☎ ✂ ✎ ✔ ★ ☺ 💾`).
+* **2a (Symbole):** Na stronie 9 wstawiłem znaki z czcionek **Symbol** (`α β Ω π ∞ ± ≤ ≥`) oraz **Wingdings** (`✉ ☎ ✂ ✈ ★ ☺ ✌`).
 * **2e (Własne równanie poniżej symboli):** Bezpośrednio pod symbolami zbudowałem od zera własne równanie matematyczne OMML (bez gotowych szablonów):
-  $$C_{IT} = \sum_{i=1}^{n} \left( \frac{k_i \cdot w_i}{\sqrt{1 + r^i}} \right)$$
+  $$f(x) = \frac{2x^3 - 5x + 1}{\sqrt{x^2 + 4}}$$
 * **2b (Cztery ilustracje z grupy `Wstawianie → Ilustracje`):**
-  * **Obrazek (`Rys. 1`, str. 9):** grafika prezentująca piramidę systemów informatycznych w organizacji (TPS → OAS/KWS → MIS/DSS → ESS).
-  * **Obiekt clipart (`Rys. 2`, str. 9):** wektorowa grafika SVG przedstawiająca stanowisko analityczne menedżera IT.
-  * **Wykres (`Rys. 3`, str. 10):** natywny wykres kolumnowy Worda z osadzonym arkuszem danych dla posortowanych wydatków z rozdziału 4 (`5 345,50 zł`, `50,00 zł`, `4 234,00 zł`, `999,99 zł`).
-  * **Zrzut fragmentu ekranu (`Rys. 4`, str. 10):** wycinek ekranu przedstawiający sformatowaną tabelę wydatków.
-* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5`, str. 10):** Narysowałem 5 kształtów (`1. Dane (TPS)` → `2. Raporty (MIS)` → `3. Analiza (DSS)` → `4. Strategia (ESS)` → `5. Decyzja IT`) połączonych 4 strzałkami, zaznaczyłem wszystkie 9 obiektów, zgrupowałem je w jeden obiekt i przeskalowałem całość z `12,4 cm` do `14,4 cm`.
-* **2d (Schemat organizacyjny SmartArt – `Rys. 6`, str. 11):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes Zarządu** → **Wiceprezes ds. IT** i **Wiceprezes ds. Finansów** → czterej **Dyrektorzy**.
+  * **Obrazek (`Rys. 1`, str. 9):** zdjęcie domku hobbita w Shire.
+  * **Obiekt clipart (`Rys. 2`, str. 9):** prosty klasyczny clipart z czerwonym kubkiem kawy.
+  * **Wykres (`Rys. 3`, str. 10):** natywny wykres kolumnowy Worda przedstawiający przykładowe miesięczne wydatki (`Jedzenie: 850 zł`, `Mieszkanie: 1400 zł`, `Transport: 120 zł`, `Rozrywka: 300 zł`).
+  * **Zrzut fragmentu ekranu (`Rys. 4`, str. 10):** odręczny wycinek ekranu (nieregularny obrys) z fragmentem bloku tytułowego dokumentu.
+* **2c (5 zgrupowanych kształtów ze strzałkami – `Rys. 5`, str. 10):** Narysowałem dwuwierszowy schemat planu dnia złożony z 5 kształtów (`Pobudka → Kawa → Zajęcia ↓ Obiad → Odpoczynek`) połączonych 4 strzałkami, zaznaczyłem wszystkie 9 obiektów, zgrupowałem je i powiększyłem grupę z `10,5 cm` do `12,6 cm`.
+* **2d (Schemat organizacyjny SmartArt – `Rys. 6`, str. 11):** Wstawiłem pionowy schemat organizacyjny (`Schemat organizacyjny`) o 3 poziomach hierarchii: **Prezes** → **Wiceprezes ds. Sprzedaży** i **Wiceprezes ds. Technicznych** → **Dyrektor Marketingu**, **Dyrektor Handlowy**, **Dyrektor Produkcji**, **Dyrektor IT**.
 
 ### Zadanie 3: Podpisy i spis rysunków (3a–3b)
 
